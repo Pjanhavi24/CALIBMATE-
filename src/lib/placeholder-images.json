@@ -1,0 +1,16 @@
+{
+  "placeholderImages": [
+    {
+      "id": "2",
+      "description": "A diverse team of professionals collaborating in a modern office",
+      "imageUrl": "https://images.unsplash.com/photo-1761912915167-558fa68f16b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cHJvZmVzc2lvbmFsJTIwdGVhbSUyMG9mZmljZXxlbnwwfHx8fDE3NjM0NTE0Mjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional team office"
+    },
+    {
+      "id": "3",
+      "description": "A profile picture of the user.",
+      "imageUrl": "https://images.unsplash.com/photo-1702478492816-843fb767d0f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cHJvZmlsZSUyMGF2YXRhcnxlbnwwfHx8fDE3NjM0NDI3NTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "profile avatar"
+    }
+  ]
+}
